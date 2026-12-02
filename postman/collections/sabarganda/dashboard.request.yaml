@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/dashboard
+method: GET
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\" : \"wildanfauzi@gmail.com\",\r
+
+    \    \"password\" : \"Limbo191\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 1|tlORTql9RLa3CDmJ4xKYj3sti5Azf3Gg6ZcO9iTle5f38b9f
+order: 2000
