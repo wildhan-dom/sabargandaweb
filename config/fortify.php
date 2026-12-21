@@ -75,6 +75,15 @@ return [
 
     'home' => '/dashboard',
 
+    'redirects' => [
+        'login' => '/dashboard',
+        'logout' => '/login',
+    ],
+
+    'prefix' => '',
+
+    'domain' => null,
+
     /*
     |--------------------------------------------------------------------------
     | Fortify Routes Prefix / Subdomain
@@ -86,9 +95,7 @@ return [
     |
     */
 
-    'prefix' => '',
-
-    'domain' => null,
+    
 
     /*
     |--------------------------------------------------------------------------
